@@ -1,0 +1,28 @@
+{
+  "name": "prism-employee-management-system",
+  "version": "1.0.0",
+  "description": "A browser-based employee management system built with modular JavaScript services.",
+  "private": true,
+  "keywords": [
+    "employee-management",
+    "frontend",
+    "jquery",
+    "bootstrap"
+  ],
+  "license": "MIT",
+  "author": "",
+  "scripts": {
+    "test": "jest",
+    "start": "webpack serve --open --config webpack.config.dev.js",
+    "build": "webpack --config webpack.config.prod.js"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^11.0.0",
+    "html-webpack-plugin": "^5.6.0",
+    "jest": "^29.7.0",
+    "webpack": "^5.91.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.0.4",
+    "webpack-merge": "^5.10.0"
+  }
+}
